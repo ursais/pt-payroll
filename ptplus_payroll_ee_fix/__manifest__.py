@@ -6,6 +6,6 @@
     "category": "Localization",
     "version": "18.0.1.0.0",
     "depends": [
-        "ptplus_payroll_ee",
+        "ptplus_payroll",
     ],
 }
